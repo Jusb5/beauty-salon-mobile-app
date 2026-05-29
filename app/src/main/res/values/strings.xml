@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Салон красоты</string>
+    <string name="services_title">Услуги</string>
+    <string name="masters_title">Выберите мастера</string>
+    <string name="booking_title">Запись</string>
+    <string name="my_appointments">Мои записи</string>
+    <string name="book">Записаться</string>
+    <string name="cancel">Отменить</string>
+    <string name="confirm_booking">Подтвердить запись</string>
+    <string name="client_name">Ваше имя</string>
+    <string name="client_phone">Телефон</string>
+    <string name="password">Пароль</string>
+    <string name="select_date">Выберите дату</string>
+    <string name="select_time">Выберите время</string>
+    <string name="duration">Длительность: %d мин</string>
+    <string name="price">%d ₽</string>
+    <string name="rating">★ %.1f</string>
+    <string name="loading">Загрузка…</string>
+    <string name="error_network">Ошибка сети. Проверьте подключение к серверу.</string>
+    <string name="error_generic">Произошла ошибка</string>
+    <string name="no_appointments">У вас пока нет записей</string>
+    <string name="booking_success">Запись успешно создана!</string>
+    <string name="booking_cancelled">Запись отменена</string>
+    <string name="back">Назад</string>
+    <string name="retry">Обновить</string>
+    <string name="no_slots">Нет свободных слотов на эту дату</string>
+
+    <string name="login_title">Вход</string>
+    <string name="login_action">Войти</string>
+    <string name="register_title">Регистрация</string>
+    <string name="register_action">Зарегистрироваться</string>
+    <string name="no_account_register">Нет аккаунта? Зарегистрироваться</string>
+    <string name="have_account_login">Уже есть аккаунт? Войти</string>
+    <string name="logout">Выйти</string>
+    <string name="dark_theme">Тёмная тема</string>
+
+    <string name="search_hint">Поиск услуг…</string>
+    <string name="clear_search">Очистить</string>
+    <string name="search_history">История поиска</string>
+    <string name="clear_history">Очистить историю</string>
+    <string name="search_no_results">Ничего не найдено</string>
+    <string name="appointments_for">Записи для: %s</string>
+    <string name="login_required">Войдите в аккаунт</string>
+</resources>
